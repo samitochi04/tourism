@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Ghana | Tourism</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ─── Navbar ─────────────────────────────────────── -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-left">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#destinations">Destination</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#ghana">Ghana</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="search-box">
+          <input type="text" placeholder="Search..." />
+          <button aria-label="Search"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ─── Mobile Nav ─────────────────────────────────── -->
+    <div class="mobile-nav-overlay" id="mobileNav">
+      <button class="mobile-nav-close" id="mobileNavClose">&times;</button>
+      <a href="#home">Home</a>
+      <a href="#destinations">Destination</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#ghana">Ghana</a>
+    </div>
+
+    <!-- ─── Hero Section ───────────────────────────────── -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQMoIF06Wg5HPVv6BvaSIko3v6U3ShvUPAbYpJPh0oXlmwlbfPhzDpZQ3WisqUv_EHzEVnAppJWfr-njHDvgx32oIY&s=19"
+          alt="Ghana landscape"
+        />
+      </div>
+
+      <!-- Social sidebar -->
+      <div class="social-sidebar">
+        <a
+          href="https://twitter.com"
+          target="_blank"
+          rel="noopener"
+          aria-label="Twitter"
+          ><i class="fab fa-twitter"></i
+        ></a>
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener"
+          aria-label="Facebook"
+          ><i class="fab fa-facebook-f"></i
+        ></a>
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener"
+          aria-label="Instagram"
+          ><i class="fab fa-instagram"></i
+        ></a>
+        <a
+          href="https://youtube.com"
+          target="_blank"
+          rel="noopener"
+          aria-label="YouTube"
+          ><i class="fab fa-youtube"></i
+        ></a>
+      </div>
+
+      <div class="hero-content">
+        <!-- Left -->
+        <div class="hero-left">
+          <div class="hero-tagline">
+            <div class="dashed-circle"></div>
+            <h2>It's Time To</h2>
+            <div class="travel-text">
+              Travel
+              <span class="plane-icon"><i class="fas fa-plane"></i></span>
+            </div>
+          </div>
+
+          <div class="hero-destination">
+            <h3>Cape Coast, Ghana</h3>
+            <p>
+              From the vibrant markets of Accra to the historic castles of Cape
+              Coast, Ghana welcomes you with warmth, colour, and a story at
+              every turn. Experience the gateway to West Africa.
+            </p>
+          </div>
+
+          <a href="#destinations" class="explore-btn">
+            Explore Now
+            <span class="btn-icon"><i class="fas fa-play"></i></span>
+          </a>
+
+          <div class="dot-pattern" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span
+            ><span></span><span></span> <span></span><span></span><span></span
+            ><span></span><span></span><span></span><span></span> <span></span
+            ><span></span><span></span><span></span><span></span><span></span
+            ><span></span> <span></span><span></span><span></span><span></span
+            ><span></span><span></span><span></span> <span></span><span></span
+            ><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span
+            ><span></span><span></span>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="hero-right">
+          <div class="main-image-wrapper">
+            <div class="main-image-frame">
+              <div class="tape tape-top-left"></div>
+              <div class="tape tape-top-right"></div>
+              <div class="tape tape-bottom-right"></div>
+              <img
+                id="mainImage"
+                src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQMoIF06Wg5HPVv6BvaSIko3v6U3ShvUPAbYpJPh0oXlmwlbfPhzDpZQ3WisqUv_EHzEVnAppJWfr-njHDvgx32oIY&s=19"
+                alt="Explore Ghana"
+              />
+            </div>
+            <div class="carousel-arrows">
+              <button
+                class="carousel-arrow"
+                id="prevArrow"
+                aria-label="Previous"
+              >
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <button class="carousel-arrow" id="nextArrow" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+          <div class="thumb-row">
+            <div class="thumb active" data-index="0">
+              <img
+                src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerCQKxjaTODxBHbO3K1OU9u_U1EG9qVhxCoeWBqlCb3SX94_F3xxIHZqTO8Q_cWD7qubamLjkLgBcIrgcAyJTN3Tep2MedS_eurI-eZBN7rVH6Y4wMLgTHCltpwCqC0mj9XWDL1=w270-h312-n-k-no"
+                alt="Ghana nature"
+              />
+            </div>
+            <div class="thumb" data-index="1">
+              <img
+                src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq13zkj90j1mzl-45qrKfOMTim-xatD6CtwJi8SO85PkDqnC_u-Dlln_X69n0K2lJAl46d2ofWvT6UkItccPcfH7XnwoVPWgZHBzSvKRnV6vM2G-z7anH4cjTy5nfNfrRfrcMhWpw=s1360-w1360-h1020-rw"
+                alt="Ghana roads"
+              />
+            </div>
+            <div class="thumb" data-index="2">
+              <img
+                src="https://labadibeachhotelgh.com/wp-content/uploads/front-v.jpg"
+                alt="Ghana mountains"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Destinations Section ───────────────────────── -->
+    <section class="destinations" id="destinations">
+      <div class="section-header">
+        <p class="overline">Where To Go</p>
+        <h2>Popular Destinations</h2>
+        <p>
+          Explore the most captivating locations across Ghana, from pristine
+          beaches to lush rainforests and centuries-old heritage sites.
+        </p>
+      </div>
+
+      <div class="dest-grid">
+        <!-- Card 1 -->
+        <div class="dest-card">
+          <div class="dest-card-img">
+            <img
+              src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq8er1p8Tdkh7s6jToHcEo42HnjNA7xMltdJB6GMovphINMT11znQ-TD3tU_FQgk_VOD-R7woU6PCx1s39IH05YyvN042KcbikaundeSirlPFSEbSn4f6E5agxoKApOpA4bTpgD=s1360-w1360-h1020-rw"
+              alt="Cape Coast Castle"
+            />
+            <span class="dest-tag">Heritage</span>
+          </div>
+          <div class="dest-card-body">
+            <h3>Cape Coast Castle</h3>
+            <p>
+              A UNESCO World Heritage Site and one of the most significant
+              historical landmarks in West Africa, bearing witness to centuries
+              of history.
+            </p>
+            <div class="dest-card-footer">
+              <span class="location">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                Cape Coast
+              </span>
+              <a href="#" class="arrow-link"
+                ><i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="dest-card">
+          <div class="dest-card-img">
+            <img
+              src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwernVPp4g9I-bWzxJk36OxHTrUwXBEKtG4qNWr1oRtj7gBfarn31hyFbOqJLPZCoKcwwsHZBPpg53lfWYleC2Yw9ZgoROZsOoPZqVNp20PsbIyWAuLhTNOIxJaqoe3gC9m1_o2C1jw=s1360-w1360-h1020-rw"
+              alt="Kakum National Park"
+            />
+            <span class="dest-tag">Nature</span>
+          </div>
+          <div class="dest-card-body">
+            <h3>Kakum National Park</h3>
+            <p>
+              Walk among the treetops on the famous canopy walkway, 40 metres
+              above the floor of this pristine tropical rainforest.
+            </p>
+            <div class="dest-card-footer">
+              <span class="location">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                Central Region
+              </span>
+              <a href="#" class="arrow-link"
+                ><i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="dest-card">
+          <div class="dest-card-img">
+            <img
+              src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq13zkj90j1mzl-45qrKfOMTim-xatD6CtwJi8SO85PkDqnC_u-Dlln_X69n0K2lJAl46d2ofWvT6UkItccPcfH7XnwoVPWgZHBzSvKRnV6vM2G-z7anH4cjTy5nfNfrRfrcMhWpw=s1360-w1360-h1020-rw"
+              alt="Mole National Park"
+            />
+            <span class="dest-tag">Wildlife</span>
+          </div>
+          <div class="dest-card-body">
+            <h3>Mole National Park</h3>
+            <p>
+              Ghana's largest wildlife refuge, home to elephants, antelopes,
+              baboons and over 300 bird species across vast savanna landscapes.
+            </p>
+            <div class="dest-card-footer">
+              <span class="location">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                Northern Region
+              </span>
+              <a href="#" class="arrow-link"
+                ><i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="dest-card">
+          <div class="dest-card-img">
+            <img
+              src="https://labadibeachhotelgh.com/wp-content/uploads/front-v.jpg"
+              alt="Labadi Beach"
+            />
+            <span class="dest-tag">Beach</span>
+          </div>
+          <div class="dest-card-body">
+            <h3>Labadi Beach</h3>
+            <p>
+              Accra's most popular beach destination, alive with music, local
+              cuisine, and the best sunset views along the Gulf of Guinea.
+            </p>
+            <div class="dest-card-footer">
+              <span class="location">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                Accra
+              </span>
+              <a href="#" class="arrow-link"
+                ><i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="dest-card">
+          <div class="dest-card-img">
+            <img
+              src="https://ghanafixer.com/wp-content/uploads/2024/10/About-Wli-Waterfalls.jpg"
+              alt="Wli Waterfalls"
+            />
+            <span class="dest-tag">Adventure</span>
+          </div>
+          <div class="dest-card-body">
+            <h3>Wli Waterfalls</h3>
+            <p>
+              The tallest waterfall in West Africa, nestled in the Volta
+              Region's Agumatsa Wildlife Sanctuary — a hiker's paradise.
+            </p>
+            <div class="dest-card-footer">
+              <span class="location">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                Volta Region
+              </span>
+              <a href="#" class="arrow-link"
+                ><i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="dest-card">
+          <div class="dest-card-img">
+            <img
+              src="https://news.delta.com/sites/default/files/styles/node_image_top_960/public/2025-04/castle-2419575_1280.jpg?itok=s3h3Kx3y"
+              alt="Elmina Castle"
+            />
+            <span class="dest-tag">Heritage</span>
+          </div>
+          <div class="dest-card-body">
+            <h3>Elmina Castle</h3>
+            <p>
+              The oldest European building in Africa, built in 1482
+              by the Portuguese. A powerful memorial and a must-visit landmark.
+            </p>
+            <div class="dest-card-footer">
+              <span class="location">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                  />
+                </svg>
+                Elmina
+              </span>
+              <a href="#" class="arrow-link"
+                ><i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Ghana Section ──────────────────────────────── -->
+    <section class="country-section" id="ghana">
+      <div class="section-header">
+        <p class="overline">Discover</p>
+        <h2>Ghana at a Glance</h2>
+        <p>
+          Known as the Gateway to West Africa, Ghana is a land of rich culture,
+          warm hospitality, and a vibrant modern identity rooted in deep
+          history.
+        </p>
+      </div>
+
+      <div class="country-grid">
+        <!-- History -->
+        <div class="country-card">
+          <div class="card-icon">🏛️</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>History</h3>
+          <p>
+            Formerly known as the Gold Coast, Ghana became the first 
+            African country to gain independence on 6 March 1957, led by Kwame
+            Nkrumah. It has since been a beacon of democracy and stability in
+            the region.
+          </p>
+        </div>
+
+        <!-- Currency -->
+        <div class="country-card">
+          <div class="card-icon">💰</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Currency</h3>
+          <p>
+            The Ghanaian Cedi (GHS) is the official currency. Major credit cards
+            are accepted in urban areas, and mobile money (especially MTN MoMo)
+            is widely used across the country.
+          </p>
+        </div>
+
+        <!-- Language -->
+        <div class="country-card">
+          <div class="card-icon">🗣️</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Language</h3>
+          <p>
+            English is the official language. Over 80 local languages are
+            spoken, including Akan (Twi), Ewe, Ga, and Dagbani. Visitors find
+            communication easy and welcoming.
+          </p>
+        </div>
+
+        <!-- Lifestyle -->
+        <div class="country-card">
+          <div class="card-icon">🎭</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Culture &amp; Lifestyle</h3>
+          <p>
+            Ghana's culture is expressed through colourful kente cloth,
+            energetic highlife music, and a tradition of storytelling. Festivals
+            like Homowo and Afahye draw visitors from around the world.
+          </p>
+        </div>
+
+        <!-- Food -->
+        <div class="country-card">
+          <div class="card-icon">🍲</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Cuisine</h3>
+          <p>
+            Ghanaian cuisine features iconic dishes like jollof rice, fufu with
+            light soup, banku and tilapia, and kelewele. Street food culture is
+            vibrant, flavourful, and affordable.
+          </p>
+        </div>
+
+        <!-- Climate -->
+        <div class="country-card">
+          <div class="card-icon">☀️</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Climate</h3>
+          <p>
+            Ghana enjoys a tropical climate with two main seasons, wet and dry.
+            Average temperatures range from 24°C to 30°C year-round, making it a
+            comfortable destination in every season.
+          </p>
+        </div>
+
+        <!-- Capital -->
+        <div class="country-card">
+          <div class="card-icon">🏙️</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Capital — Accra</h3>
+          <p>
+            Accra is a fast-growing, cosmopolitan city blending modern
+            development with traditional heritage. From Osu's nightlife to the
+            Kwame Nkrumah Memorial, the city pulses with energy.
+          </p>
+        </div>
+
+        <!-- Travel Tips -->
+        <div class="country-card">
+          <div class="card-icon">✈️</div>
+          <div class="ghana-accent">
+            <span></span><span></span><span></span>
+          </div>
+          <h3>Travel Tips</h3>
+          <p>
+            Kotoka International Airport (ACC) in Accra is the main entry point.
+            Visa requirements vary by nationality. Ghana is considered one of
+            the safest countries in West Africa for tourism.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Contact / Footer ───────────────────────────── -->
+    <footer class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <div class="brand">Discover<span>Ghana</span></div>
+          <p>
+            Promoting the beauty, heritage, and hospitality of Ghana to the
+            world. A partnership with the Government of the Republic of Ghana.
+          </p>
+          <div class="contact-socials">
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://tiktok.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="TikTok"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <div class="contact-col">
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#ghana">About Ghana</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="contact-col">
+            <h4>Get in Touch</h4>
+            <!-- <a href="mailto:info@discoverghana.gov.gh"
+              >info@discoverghana.gov.gh</a
+            > -->
+            <p>Ministry of Tourism, Arts &amp; Culture</p>
+            <p>Accra, Ghana</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-bottom">
+        &copy; 2026 Samuel FOTSO. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
